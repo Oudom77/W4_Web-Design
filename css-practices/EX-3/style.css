@@ -1,0 +1,30 @@
+/* TODO */
+
+body {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+
+
+}
+
+button {
+
+    background-color: pink;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 30px;
+    border: solid 3px rgb(179, 119, 129);
+}
+
+button:hover {
+
+    background-color: purple;
+    border-color: rgb(77, 1, 77);
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: transform 1s ease;
+
+}
